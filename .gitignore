@@ -1,0 +1,4 @@
+.venv/
+/experiments/tes/.venv
+__pycache__/
+models/*.h5
