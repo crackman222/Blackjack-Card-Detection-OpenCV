@@ -35,9 +35,10 @@ Use a webcam at index 0 and show cards one at a time. The game starts at a menu,
 | `classify/` | standalone card classification scripts |
 | `experiments/` | old scratch and coursework scripts |
 | `data/` | card images and the training dataset |
-| `models/` | trained `.h5` models (not tracked) |
 | `samples/` | test images |
 
 ## License
 
 MIT, see [LICENSE](LICENSE).
+
+This project was built for a final project as a requirement to complete an Image and Video Processing class. Originally built in 2024
